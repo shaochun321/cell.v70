@@ -1,0 +1,20 @@
+{
+  "version": "v61",
+  "mainline_architecture": "overview-first benchmark",
+  "fixed_farther_scale_stack": "v59 stack",
+  "next_authoritative_task": "raw/process-only overview candidate-definition audit on seen scales, then replay against frozen N288 harder benchmark",
+  "new_files": [
+    "outputs/stage1_measurement_overview_provenance_audit_v59_stack_n288_harder_full_target_family/STAGE1_MEASUREMENT_OVERVIEW_PROVENANCE_AUDIT_V59_STACK_N288_HARDER_FULL_TARGET_FAMILY_REPORT.md",
+    "outputs/stage1_measurement_overview_provenance_audit_v59_stack_n288_harder_full_target_family/stage1_measurement_overview_provenance_audit_v59_stack_n288_harder_full_target_family_analysis.json",
+    "scripts/analyze_stage1_measurement_overview_provenance_audit.py",
+    "src/cell_sphere_core/analysis/feature_provenance.py",
+    "docs/PROJECT_HANDOFF_STAGE1.md",
+    "docs/PHILOSOPHY_AND_DEFINITIONS_STAGE1.md",
+    "docs/READOUT_GOVERNANCE_AND_ANTI_PATCH_ILLUSION_STAGE1.md"
+  ],
+  "packages": {
+    "restart_full": "cell_sphere_core_stage1_restart_full_v61.zip",
+    "handoff_bundle": "cell_sphere_core_stage1_handoff_bundle_v61.zip",
+    "reports_only": "cell_sphere_core_stage1_reports_only_v61.zip"
+  }
+}

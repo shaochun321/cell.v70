@@ -1,0 +1,19 @@
+{
+  "version": "v64",
+  "mainline_architecture": "frozen v62 raw/process-only overview-first candidate",
+  "historical_benchmark_reference": "v59 stack frozen N288 harder benchmark",
+  "fresh_farther_unseen_scale_result": "N384 harder seeds 7-14 clean under frozen v62 candidate",
+  "next_authoritative_task": "run broader nuisance / grammar-shift farther-scale study under the frozen v62 candidate before opening Stage 2 as mainline",
+  "new_files": [
+    "docs/PROJECT_HANDOFF_STAGE1_v64.md",
+    "docs/PHILOSOPHY_AND_DEFINITIONS_STAGE1_v64.md",
+    "docs/GEOMETRIC_CANONICALIZATION_AND_RESIDUAL_RELATION_HYPOTHESES_STAGE1_v64.md",
+    "outputs/stage1_appendix_scale_index_k_and_interface_bundle_ontology_clarification/STAGE1_APPENDIX_SCALE_INDEX_K_AND_INTERFACE_BUNDLE_ONTOLOGY_CLARIFICATION_REPORT.md",
+    "outputs/stage1_appendix_scale_index_k_and_interface_bundle_ontology_clarification/stage1_appendix_scale_index_k_and_interface_bundle_ontology_clarification_analysis.json"
+  ],
+  "packages": {
+    "restart_full": "cell_sphere_core_stage1_restart_full_v64.zip",
+    "handoff_bundle": "cell_sphere_core_stage1_handoff_bundle_v64.zip",
+    "reports_only": "cell_sphere_core_stage1_reports_only_v64.zip"
+  }
+}

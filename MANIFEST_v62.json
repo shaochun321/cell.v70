@@ -1,0 +1,18 @@
+{
+  "version": "v62",
+  "mainline_architecture": "raw/process-only overview-first candidate",
+  "historical_benchmark_reference": "v59 stack frozen N288 harder benchmark",
+  "next_authoritative_task": "fresh farther unseen scale and/or broader nuisance replay under the frozen v62 candidate",
+  "new_files": [
+    "outputs/stage1_raw_process_only_overview_candidate_definition_audit_and_n288_frozen_benchmark_replay/STAGE1_RAW_PROCESS_ONLY_OVERVIEW_CANDIDATE_DEFINITION_AUDIT_AND_N288_FROZEN_BENCHMARK_REPLAY_REPORT.md",
+    "outputs/stage1_raw_process_only_overview_candidate_definition_audit_and_n288_frozen_benchmark_replay/stage1_raw_process_only_overview_candidate_definition_audit_and_n288_frozen_benchmark_replay_analysis.json",
+    "docs/PROJECT_HANDOFF_STAGE1_v62.md",
+    "docs/PHILOSOPHY_AND_DEFINITIONS_STAGE1_v62.md",
+    "docs/RESIDUAL_CONDITION_ATLAS_STAGE1_v62.md"
+  ],
+  "packages": {
+    "restart_full": "cell_sphere_core_stage1_restart_full_v62.zip",
+    "handoff_bundle": "cell_sphere_core_stage1_handoff_bundle_v62.zip",
+    "reports_only": "cell_sphere_core_stage1_reports_only_v62.zip"
+  }
+}

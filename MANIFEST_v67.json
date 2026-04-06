@@ -1,0 +1,19 @@
+{
+  "version": "v67",
+  "mainline_architecture": "raw/process-only overview-first",
+  "frozen_clean_candidate": "v62 process-only candidate",
+  "latest_result": "N384 second grammar-family scout clean under frozen v62 candidate",
+  "next_authoritative_task": "run second farther unseen grammar family seed expansion under the frozen v62 candidate before opening Stage 2 as mainline",
+  "new_files": [
+    "docs/PROJECT_HANDOFF_STAGE1_v67.md",
+    "docs/NEXT_CHAT_BOOTSTRAP_v67.txt",
+    "docs/PHILOSOPHY_AND_DEFINITIONS_STAGE1_v67.md",
+    "outputs/stage1_raw_process_only_farther_unseen_scale_n384_second_grammar_scout_frozen_v62_candidate/STAGE1_RAW_PROCESS_ONLY_FARTHER_UNSEEN_SCALE_N384_SECOND_GRAMMAR_SCOUT_FROZEN_V62_CANDIDATE_REPORT.md",
+    "outputs/stage1_raw_process_only_farther_unseen_scale_n384_second_grammar_scout_frozen_v62_candidate/stage1_raw_process_only_farther_unseen_scale_n384_second_grammar_scout_frozen_v62_candidate_analysis.json"
+  ],
+  "packages": {
+    "restart_full": "cell_sphere_core_stage1_restart_full_v67.zip",
+    "handoff_bundle": "cell_sphere_core_stage1_handoff_bundle_v67.zip",
+    "reports_only": "cell_sphere_core_stage1_reports_only_v67.zip"
+  }
+}

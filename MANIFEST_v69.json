@@ -1,0 +1,17 @@
+{
+  "version": "v69",
+  "based_on": "v68",
+  "mainline_architecture": "raw/process-only overview-first",
+  "appendix_branch": "phi-family / k-canonicalization diagnostics round1",
+  "new_files": [
+    "PROJECT_HANDOFF_STAGE1_v69.md",
+    "NEXT_CHAT_BOOTSTRAP_v69.txt",
+    "PHILOSOPHY_AND_DEFINITIONS_STAGE1_v69.md",
+    "DECISION_LOG_AND_ROUTE_CHANGES_STAGE1_v69.md",
+    "GLOBAL_OVERVIEW_APPENDIX_STAGE1_v69.md",
+    "READOUT_GOVERNANCE_AND_ANTI_PATCH_ILLUSION_STAGE1_v69.md",
+    "GEOMETRIC_CANONICALIZATION_AND_RESIDUAL_RELATION_HYPOTHESES_STAGE1_v69.md",
+    "STAGE1_PHI_FAMILY_K_CANONICALIZATION_DIAGNOSTICS_ROUND1_REPORT.md",
+    "stage1_phi_family_k_canonicalization_diagnostics_round1_analysis.json"
+  ]
+}

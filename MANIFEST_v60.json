@@ -1,0 +1,18 @@
+{
+  "version": "v60",
+  "mainline_architecture": "overview-first",
+  "fixed_farther_scale_stack": "v59 stack",
+  "next_authoritative_task": "Stage-1.5 measurement / overview provenance audit",
+  "new_files": [
+    "outputs/stage1_global_overview_farther_scale_n288_harder_full_target_family_v59_stack_consolidated_raw_replay/STAGE1_GLOBAL_OVERVIEW_FARTHER_SCALE_N288_HARDER_FULL_TARGET_FAMILY_V59_STACK_CONSOLIDATED_RAW_REPLAY_REPORT.md",
+    "outputs/stage1_global_overview_farther_scale_n288_harder_full_target_family_v59_stack_consolidated_raw_replay/stage1_global_overview_farther_scale_n288_harder_full_target_family_v59_stack_consolidated_raw_replay_analysis.json",
+    "docs/PROJECT_HANDOFF_STAGE1.md",
+    "docs/PHILOSOPHY_AND_DEFINITIONS_STAGE1.md",
+    "docs/RESIDUAL_CONDITION_ATLAS_STAGE1.md"
+  ],
+  "packages": {
+    "restart_full": "cell_sphere_core_stage1_restart_full_v60.zip",
+    "handoff_bundle": "cell_sphere_core_stage1_handoff_bundle_v60.zip",
+    "reports_only": "cell_sphere_core_stage1_reports_only_v60.zip"
+  }
+}

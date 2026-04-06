@@ -1,0 +1,173 @@
+{
+  "protocol": "stage1_phi_family_k_canonicalization_diagnostics_round2",
+  "status": "appendix_only_diagnostic",
+  "governance": {
+    "promotable_to_mainline": false,
+    "frozen_stage1_mainline_changed": false,
+    "selection_mode": "none; carry forward frozen v62 raw/process-only candidate and compare appendix-only k-family diagnostics across two farther grammar families",
+    "interpretation_rule": "read as relation evidence only unless broader cross-family gains appear without complexity inflation"
+  },
+  "frozen_reference_candidate": {
+    "source_version": "v62 raw/process-only candidate",
+    "gate_keys": [
+      "process_state_diagnostics.active_summary.mean_static_index",
+      "interface_lineage_diagnostics.tracks.local_propagation_track.active_mean_signed_polarity"
+    ],
+    "nontranslation_key": "state_memory_diagnostics.peak_memory_trace_strength",
+    "sign_key": "interface_lineage_diagnostics.tracks.discrete_channel_track.active_family_axis_balance.dynamic_phasic_family.x"
+  },
+  "families": [
+    {
+      "family_name": "first_grammar_family",
+      "panel": {
+        "scale": 384,
+        "seeds": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "profiles": [
+          "early_sharp",
+          "mid_balanced",
+          "late_soft"
+        ],
+        "cases": 80,
+        "root": "/mnt/data/v70_n384_first_grammar_panel"
+      },
+      "k_family": {
+        "k0_raw_standardized": {
+          "description": "k0_raw_standardized",
+          "full_panel": {
+            "max_intra_radius": 1.9188357395547377,
+            "min_inter_centroid_distance": 2.5814696928452885,
+            "margin_ratio": 1.3453312545889486
+          },
+          "seed_split_15_18_to_19_22": {
+            "overall_accuracy": 1.0,
+            "translation_accuracy": 1.0
+          },
+          "seed_split_19_22_to_15_18": {
+            "overall_accuracy": 1.0,
+            "translation_accuracy": 1.0
+          }
+        },
+        "k1_profile_centered": {
+          "description": "k1_profile_centered",
+          "full_panel": {
+            "max_intra_radius": 1.6565572555381571,
+            "min_inter_centroid_distance": 1.78062731064512,
+            "margin_ratio": 1.0748963277255739
+          },
+          "seed_split_15_18_to_19_22": {
+            "overall_accuracy": 0.9,
+            "translation_accuracy": 1.0
+          },
+          "seed_split_19_22_to_15_18": {
+            "overall_accuracy": 0.9,
+            "translation_accuracy": 1.0
+          }
+        },
+        "k2_profile_centered_gate_radial": {
+          "description": "k2_profile_centered_gate_radial",
+          "full_panel": {
+            "max_intra_radius": 1.6558193139682962,
+            "min_inter_centroid_distance": 1.736389808700005,
+            "margin_ratio": 1.0486589895721263
+          },
+          "seed_split_15_18_to_19_22": {
+            "overall_accuracy": 1.0,
+            "translation_accuracy": 1.0
+          },
+          "seed_split_19_22_to_15_18": {
+            "overall_accuracy": 1.0,
+            "translation_accuracy": 1.0
+          }
+        }
+      }
+    },
+    {
+      "family_name": "second_grammar_family",
+      "panel": {
+        "scale": 384,
+        "seeds": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "profiles": [
+          "early_balanced",
+          "mid_soft",
+          "late_sharp"
+        ],
+        "cases": 80
+      },
+      "k_family": {
+        "k0_raw_standardized": {
+          "description": "featurewise standardization only on the current four process-derived coordinates",
+          "full_panel": {
+            "max_intra_radius": 1.2923252123142528,
+            "min_inter_centroid_distance": 2.5801061564442223,
+            "margin_ratio": 1.9964836496719385
+          },
+          "seed_split_15_18_to_19_22": {
+            "overall_accuracy": 1.0,
+            "translation_accuracy": 1.0
+          },
+          "seed_split_19_22_to_15_18": {
+            "overall_accuracy": 1.0,
+            "translation_accuracy": 1.0
+          }
+        },
+        "k1_profile_centered": {
+          "description": "subtract profile-conditioned background offsets before standardization",
+          "full_panel": {
+            "max_intra_radius": 1.1444140745453835,
+            "min_inter_centroid_distance": 1.7759248112429185,
+            "margin_ratio": 1.5518201416287207
+          },
+          "seed_split_15_18_to_19_22": {
+            "overall_accuracy": 1.0,
+            "translation_accuracy": 1.0
+          },
+          "seed_split_19_22_to_15_18": {
+            "overall_accuracy": 1.0,
+            "translation_accuracy": 1.0
+          }
+        },
+        "k2_profile_centered_gate_radial": {
+          "description": "profile-centering plus radial normalization of the two coarse gate coordinates",
+          "full_panel": {
+            "max_intra_radius": 1.1266917176194449,
+            "min_inter_centroid_distance": 1.7597280471150674,
+            "margin_ratio": 1.5618540720554395
+          },
+          "seed_split_15_18_to_19_22": {
+            "overall_accuracy": 1.0,
+            "translation_accuracy": 1.0
+          },
+          "seed_split_19_22_to_15_18": {
+            "overall_accuracy": 1.0,
+            "translation_accuracy": 1.0
+          }
+        }
+      }
+    }
+  ],
+  "interpretation": {
+    "entry_condition_met": true,
+    "summary": "both farther grammar families remain reciprocal-split clean under all tested lightweight k-canonicalization variants",
+    "current_best_reading": "k-family work is justified as governed comparative appendix diagnostics, not as promotion evidence",
+    "next_authoritative_task": "cross-family transfer diagnostics while keeping the frozen Stage-1 mainline unchanged"
+  },
+  "reconstruction_note": "the first farther grammar family raw panel was reconstructed under an explicit fixed parameterization for this appendix diagnostic because the earlier raw root was not preserved"
+}

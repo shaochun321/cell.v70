@@ -1,0 +1,29 @@
+# NEXT CHAT BOOTSTRAP — v70
+
+Read in this order:
+1. `PROJECT_HANDOFF_STAGE1_v70.md`
+2. `PHILOSOPHY_AND_DEFINITIONS_STAGE1_v70.md`
+3. `DECISION_LOG_AND_ROUTE_CHANGES_STAGE1_v70.md`
+4. `BACKUP_AND_REJECTED_PATHS_STAGE1_v70.md`
+5. `GLOBAL_OVERVIEW_APPENDIX_STAGE1_v70.md`
+6. `READOUT_GOVERNANCE_AND_ANTI_PATCH_ILLUSION_STAGE1_v70.md`
+7. `RESIDUAL_TAXONOMY_AND_RELATION_HYPOTHESES_STAGE1_v70.md`
+8. `GEOMETRIC_CANONICALIZATION_AND_RESIDUAL_RELATION_HYPOTHESES_STAGE1_v70.md`
+9. `RESIDUAL_CONDITION_ATLAS_STAGE1_v70.md`
+10. latest reports:
+   - `STAGE1_RAW_PROCESS_ONLY_FARTHER_UNSEEN_SCALE_N384_SECOND_GRAMMAR_SEEDEXP_FROZEN_V62_CANDIDATE_REPORT.md`
+   - `STAGE1_PHI_FAMILY_K_CANONICALIZATION_DIAGNOSTICS_ROUND1_REPORT.md`
+   - `STAGE1_PHI_FAMILY_K_CANONICALIZATION_DIAGNOSTICS_ROUND2_REPORT.md`
+
+Current authoritative status:
+- frozen mainline reference: **v62 raw/process-only candidate**
+- `N288 harder`: **clean**
+- `N384 harder`: **clean**
+- first farther grammar family: **clean through seed expansion**
+- second farther grammar family: **clean through seed expansion**
+- appendix `Phi-family / k` notebook: **open, but diagnostic only**
+
+Immediate next task:
+- run **cross-family transfer diagnostics** for the `k` variants
+- keep the frozen Stage-1 mainline unchanged
+- do not narrate appendix `k` work as mechanism promotion

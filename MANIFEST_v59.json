@@ -1,0 +1,17 @@
+{
+  "version": "v59",
+  "mainline_architecture": "overview-first",
+  "next_authoritative_task": "consolidated fresh raw replay of N288 harder target family seeds 7-24 under fixed v59 stack",
+  "new_files": [
+    "outputs/stage1_global_overview_farther_scale_n288_harder_phase2_negative_early_soft_spill_raw_validation/STAGE1_GLOBAL_OVERVIEW_FARTHER_SCALE_N288_HARDER_PHASE2_NEGATIVE_EARLY_SOFT_SPILL_RAW_VALIDATION_REPORT.md",
+    "outputs/stage1_global_overview_farther_scale_n288_harder_phase2_negative_early_soft_spill_raw_validation/stage1_global_overview_farther_scale_n288_harder_phase2_negative_early_soft_spill_raw_validation_analysis.json",
+    "docs/PROJECT_HANDOFF_STAGE1.md",
+    "docs/RESIDUAL_CONDITION_ATLAS_STAGE1.md",
+    "docs/PHILOSOPHY_AND_DEFINITIONS_STAGE1.md"
+  ],
+  "packages": {
+    "restart_full": "cell_sphere_core_stage1_restart_full_v59.zip",
+    "handoff_bundle": "cell_sphere_core_stage1_handoff_bundle_v59.zip",
+    "reports_only": "cell_sphere_core_stage1_reports_only_v59.zip"
+  }
+}

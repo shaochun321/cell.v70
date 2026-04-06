@@ -1,0 +1,26 @@
+# NEXT CHAT BOOTSTRAP — v69
+
+Read in this order:
+1. `PROJECT_HANDOFF_STAGE1_v69.md`
+2. `PHILOSOPHY_AND_DEFINITIONS_STAGE1_v69.md`
+3. `DECISION_LOG_AND_ROUTE_CHANGES_STAGE1_v69.md`
+4. `BACKUP_AND_REJECTED_PATHS_STAGE1_v69.md`
+5. `GLOBAL_OVERVIEW_APPENDIX_STAGE1_v69.md`
+6. `READOUT_GOVERNANCE_AND_ANTI_PATCH_ILLUSION_STAGE1_v69.md`
+7. `RESIDUAL_TAXONOMY_AND_RELATION_HYPOTHESES_STAGE1_v69.md`
+8. `GEOMETRIC_CANONICALIZATION_AND_RESIDUAL_RELATION_HYPOTHESES_STAGE1_v69.md`
+9. `RESIDUAL_CONDITION_ATLAS_STAGE1_v69.md`
+10. latest reports:
+   - `STAGE1_RAW_PROCESS_ONLY_FARTHER_UNSEEN_SCALE_N384_SECOND_GRAMMAR_SEEDEXP_FROZEN_V62_CANDIDATE_REPORT.md`
+   - `STAGE1_PHI_FAMILY_K_CANONICALIZATION_DIAGNOSTICS_ROUND1_REPORT.md`
+
+Current authoritative status:
+- frozen Stage-1 mainline: **v62 raw/process-only candidate**
+- `N288 harder`, `N384 harder`, first N384 grammar family, and second N384 grammar family are all clean under the frozen candidate
+- appendix-level `Phi-family / k-canonicalization diagnostics` is now open as a governed parallel branch
+- current diagnostic evidence is **relation evidence only**, not promotion evidence
+
+Immediate next task:
+- run the same appendix-level `Phi-family / k-canonicalization diagnostics` on the first N384 grammar family
+- then compare both farther grammar families in one shared notebook
+- do **not** replace the frozen Stage-1 mainline while doing so
